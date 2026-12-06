@@ -12,7 +12,6 @@ import {
   Layers, 
   GraduationCap, 
   Scissors,
-  Shield,
   Users,
   Info,
   ShoppingCart,
@@ -99,36 +98,6 @@ export const Projects: React.FC = () => {
             <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
               <span>Multi-ateliers Bamako</span>
               <span className="text-purple-400">Flutter cross-platform</span>
-            </div>
-          </div>
-        );
-
-      case 'plateforme-vps-vpn':
-        return (
-          <div className="w-full h-44 bg-gradient-to-br from-slate-900 via-indigo-950 to-blue-950 p-4 flex flex-col justify-between rounded-t-xl border-b border-slate-200 dark:border-slate-800 relative overflow-hidden group-hover:scale-[1.01] transition-transform duration-300">
-            <div className="flex items-center justify-between text-[11px] font-mono text-slate-300">
-              <div className="flex items-center gap-1.5 bg-slate-950/80 px-2 py-0.5 rounded border border-slate-800">
-                <Shield className="w-3.5 h-3.5 text-cyan-400" />
-                <span>CloudNode_VPS_Inertia</span>
-              </div>
-              <span className="text-cyan-300 bg-cyan-500/15 px-2 py-0.5 rounded border border-cyan-500/30">React + Inertia + Laravel</span>
-            </div>
-            <div className="grid grid-cols-2 gap-2 my-auto">
-              <div className="p-2 rounded bg-slate-900/90 border border-slate-800">
-                <span className="text-[10px] text-slate-400 block font-mono">VPS Instance #01</span>
-                <span className="text-xs font-semibold text-emerald-400 flex items-center gap-1 font-mono">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
-                  En ligne (99.9%)
-                </span>
-              </div>
-              <div className="p-2 rounded bg-slate-900/90 border border-slate-800">
-                <span className="text-[10px] text-slate-400 block font-mono">Tunnel VPN</span>
-                <span className="text-xs font-semibold text-cyan-300 font-mono">WireGuard Actif</span>
-              </div>
-            </div>
-            <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
-              <span>Provisioning automatisé</span>
-              <span className="text-cyan-400">Dashboard React SPA</span>
             </div>
           </div>
         );

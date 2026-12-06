@@ -194,25 +194,6 @@ export const projectsData: Project[] = [
     badge: "Mobile & Métier"
   },
   {
-    id: "plateforme-vps-vpn",
-    title: "Plateforme Commerciale VPS & VPN",
-    category: "web",
-    categoryLabel: "E-Commerce & Cloud",
-    description: "Plateforme web moderne pour la présentation, configuration et commande d'offres d'hébergement VPS et serveurs VPN.",
-    longDescription: "Interface web ultra-réactive conçue avec une pile technologique moderne (Inertia.js + React), offrant une expérience utilisateur fluide pour la souscription à des offres serveurs privés virtuels et réseaux privés sécurisés.",
-    technologies: ["Laravel", "React", "Inertia.js", "Tailwind CSS", "shadcn/ui"],
-    features: [
-      "Catalogue interactif des offres VPS et abonnements VPN",
-      "Calculateur dynamique des ressources et spécifications techniques",
-      "Système complet de panier d'achat et récapitulatif de commande",
-      "Espace client avec authentification sécurisée",
-      "Gestion des thèmes clair / sombre (Dark/Light mode)",
-      "Architecture hybride moderne couplant robustesse Laravel et réactivité React"
-    ],
-    iconName: "Shield",
-    badge: "Stack Moderne"
-  },
-  {
     id: "portfolio-collaboratif",
     title: "Portfolio Collaboratif d'Équipe",
     category: "collab",
