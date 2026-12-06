@@ -11,11 +11,14 @@ import {
   Server, 
   Layers, 
   GraduationCap, 
-  Scissors, 
-  Cross, 
-  Shield, 
-  Users, 
-  Info 
+  Scissors,
+  Cross,
+  Shield,
+  Users,
+  Info,
+  ShoppingCart,
+  Truck,
+  Bot
 } from 'lucide-react';
 import { projectsData } from '../data/portfolioData';
 import { Project } from '../types';
@@ -101,7 +104,7 @@ export const Projects: React.FC = () => {
           </div>
         );
 
-      case 'api-pharmacie':
+      case 'api-pharmacies':
         return (
           <div className="w-full h-44 bg-gradient-to-br from-emerald-950 via-slate-900 to-teal-950 p-4 flex flex-col justify-between rounded-t-xl border-b border-slate-200 dark:border-slate-800 relative overflow-hidden group-hover:scale-[1.01] transition-transform duration-300">
             <div className="flex items-center justify-between text-[11px] font-mono text-slate-300">
@@ -176,6 +179,90 @@ export const Projects: React.FC = () => {
           </div>
         );
 
+      case 'gestion-commerciale':
+        return (
+          <div className="w-full h-44 bg-gradient-to-br from-amber-950 via-slate-900 to-orange-950 p-4 flex flex-col justify-between rounded-t-xl border-b border-slate-200 dark:border-slate-800 relative overflow-hidden group-hover:scale-[1.01] transition-transform duration-300">
+            <div className="flex items-center justify-between text-[11px] font-mono text-slate-300">
+              <div className="flex items-center gap-1.5 bg-slate-950/80 px-2 py-0.5 rounded border border-slate-800">
+                <ShoppingCart className="w-3.5 h-3.5 text-amber-400" />
+                <span>Caisse_POS</span>
+              </div>
+              <span className="text-amber-300 bg-amber-500/15 px-2 py-0.5 rounded border border-amber-500/30">React + PocketBase</span>
+            </div>
+            <div className="grid grid-cols-3 gap-2 my-auto">
+              <div className="p-2 rounded bg-slate-900/90 border border-slate-800 text-center">
+                <span className="text-[10px] text-slate-400 block">Ventes/jour</span>
+                <span className="text-xs font-bold text-white font-mono">86</span>
+              </div>
+              <div className="p-2 rounded bg-slate-900/90 border border-slate-800 text-center">
+                <span className="text-[10px] text-slate-400 block">Articles</span>
+                <span className="text-xs font-bold text-amber-400 font-mono">512</span>
+              </div>
+              <div className="p-2 rounded bg-slate-900/90 border border-slate-800 text-center">
+                <span className="text-[10px] text-slate-400 block">Stock bas</span>
+                <span className="text-xs font-bold text-rose-400 font-mono">7</span>
+              </div>
+            </div>
+            <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
+              <span>Boutique · Resto · Services</span>
+              <span className="text-amber-400">Rapports CA ✓</span>
+            </div>
+          </div>
+        );
+
+      case 'gestion-flotte':
+        return (
+          <div className="w-full h-44 bg-gradient-to-br from-cyan-950 via-slate-900 to-sky-950 p-4 flex flex-col justify-between rounded-t-xl border-b border-slate-200 dark:border-slate-800 relative overflow-hidden group-hover:scale-[1.01] transition-transform duration-300">
+            <div className="flex items-center justify-between text-[11px] font-mono text-slate-300">
+              <div className="flex items-center gap-1.5 bg-slate-950/80 px-2 py-0.5 rounded border border-slate-800">
+                <Truck className="w-3.5 h-3.5 text-sky-400" />
+                <span>Fleet_Manager</span>
+              </div>
+              <span className="text-sky-300 bg-sky-500/15 px-2 py-0.5 rounded border border-sky-500/30">React + PocketBase</span>
+            </div>
+            <div className="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800/80 my-auto space-y-1.5">
+              <div className="flex justify-between text-[11px] text-slate-300 font-mono">
+                <span>Véhicule AB-452-ML</span>
+                <span className="text-emerald-400 font-semibold">En service</span>
+              </div>
+              <div className="flex justify-between text-[10px] text-slate-400 font-mono">
+                <span>Carburant ce mois</span>
+                <span className="text-sky-300">142 500 FCFA</span>
+              </div>
+              <div className="flex justify-between text-[10px] text-slate-400 font-mono">
+                <span>Visite technique</span>
+                <span className="text-amber-400">dans 12 j</span>
+              </div>
+            </div>
+            <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
+              <span>Parc · Chauffeurs · Entretien</span>
+              <span className="text-sky-400">Alertes échéances</span>
+            </div>
+          </div>
+        );
+
+      case 'pcsolde':
+        return (
+          <div className="w-full h-44 bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950 p-4 flex flex-col justify-between rounded-t-xl border-b border-slate-200 dark:border-slate-800 relative overflow-hidden group-hover:scale-[1.01] transition-transform duration-300">
+            <div className="flex items-center justify-between text-[11px] font-mono text-slate-300">
+              <div className="flex items-center gap-1.5 bg-slate-950/80 px-2 py-0.5 rounded border border-slate-800">
+                <Bot className="w-3.5 h-3.5 text-indigo-400" />
+                <span>PcSolde_bot.py</span>
+              </div>
+              <span className="text-indigo-300 bg-indigo-500/15 px-2 py-0.5 rounded border border-indigo-500/30">Python</span>
+            </div>
+            <div className="bg-slate-950/90 rounded-lg p-2 font-mono text-[10px] text-slate-300 border border-slate-800 my-auto space-y-1">
+              <div className="text-indigo-400">$ python pcsolde.py --sync</div>
+              <div className="text-slate-400 pl-2">→ 48 offres récupérées</div>
+              <div className="text-emerald-400 pl-2">→ Catalogue prêt · publication WhatsApp/FB</div>
+            </div>
+            <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
+              <span>Veille fournisseurs</span>
+              <span className="text-indigo-400">Automatisation</span>
+            </div>
+          </div>
+        );
+
       default:
         return (
           <div className="w-full h-44 bg-slate-900 p-4 flex items-center justify-center border-b border-slate-800">
@@ -199,7 +286,7 @@ export const Projects: React.FC = () => {
             Projets Clés & Démonstrateurs
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-            Sélection de 5 projets majeurs illustrant la maîtrise du cycle complet de développement logiciel, du backend robuste aux interfaces mobiles et web réactives.
+            Sélection de projets majeurs illustrant la maîtrise du cycle complet de développement logiciel, du backend robuste aux interfaces mobiles et web réactives.
           </p>
         </div>
 

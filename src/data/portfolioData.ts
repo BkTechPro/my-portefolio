@@ -53,8 +53,8 @@ export const profileData: ProfileData = {
     },
     {
       platform: "GitHub",
-      url: "https://github.com/",
-      isPlaceholder: true
+      url: "https://github.com/BkTechPro",
+      isPlaceholder: false
     },
     {
       platform: "Email",
@@ -253,6 +253,62 @@ export const projectsData: Project[] = [
     demoUrl: "https://votre-compte.github.io/portfolio-collaboratif", // Placeholder
     iconName: "Users",
     badge: "Projet d'Équipe & CI/CD"
+  },
+  {
+    id: "gestion-commerciale",
+    title: "Application de Gestion Commerciale",
+    category: "fullstack",
+    categoryLabel: "Web & Gestion",
+    description: "Solution de gestion commerciale généraliste et ultra simple : caisse, stock et ventes pour boutiques, restaurants et petits commerces.",
+    longDescription: "Application web polyvalente pensée pour les petits commerçants qui veulent digitaliser leur activité sans complexité. Elle couvre la caisse, le suivi des stocks, les ventes et la relation clients/fournisseurs, et s'adapte à tout type d'activité (boutique, restaurant, prestation de services).",
+    technologies: ["React", "PocketBase", "TypeScript", "Tailwind CSS"],
+    features: [
+      "Caisse rapide et enregistrement des ventes en temps réel",
+      "Gestion des stocks, articles et alertes de rupture",
+      "Fiches clients et fournisseurs centralisées",
+      "Tableaux de bord et rapports de chiffre d'affaires",
+      "Adaptable à plusieurs secteurs (commerce, restauration, services)",
+      "Interface épurée et prise en main immédiate"
+    ],
+    iconName: "ShoppingCart",
+    badge: "SaaS / Multi-secteur"
+  },
+  {
+    id: "gestion-flotte",
+    title: "Application de Gestion de Flotte",
+    category: "fullstack",
+    categoryLabel: "Web & Gestion",
+    description: "Plateforme de suivi d'une flotte de véhicules : carburant, entretien, affectation des chauffeurs et échéances de documents.",
+    longDescription: "Application de gestion de flotte développée pour une entreprise, conçue pour être réutilisable par d'autres sociétés. Elle centralise le suivi des véhicules, des coûts de carburant et d'entretien, l'affectation des chauffeurs et le pilotage des échéances administratives (assurance, visite technique).",
+    technologies: ["React", "PocketBase", "TypeScript", "Tailwind CSS"],
+    features: [
+      "Parc de véhicules avec fiches détaillées",
+      "Suivi des pleins de carburant et de la consommation",
+      "Planification et historique des entretiens",
+      "Affectation et suivi des chauffeurs",
+      "Alertes sur les échéances (assurance, visite technique)",
+      "Tableaux de bord des coûts par véhicule"
+    ],
+    iconName: "Truck",
+    badge: "Logistique & Suivi"
+  },
+  {
+    id: "pcsolde",
+    title: "PcSolde — Automatisation Revendeur",
+    category: "api",
+    categoryLabel: "Automatisation & Outil",
+    description: "Outil d'automatisation pour revendeur de PC : veille des offres fournisseurs et préparation des publications.",
+    longDescription: "Outil développé en Python pour automatiser le quotidien d'un revendeur de matériel informatique : collecte des offres des fournisseurs, mise en forme d'un catalogue et préparation des publications vers les canaux de vente (WhatsApp, page Facebook).",
+    technologies: ["Python", "Automatisation", "Web Scraping"],
+    features: [
+      "Collecte automatisée des offres fournisseurs",
+      "Mise en forme et génération d'un catalogue",
+      "Préparation des publications pour WhatsApp et Facebook",
+      "Gain de temps sur les tâches répétitives de veille",
+      "Base extensible vers d'autres canaux de vente"
+    ],
+    iconName: "Bot",
+    badge: "Automatisation"
   }
 ];
 
