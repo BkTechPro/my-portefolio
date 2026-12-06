@@ -12,7 +12,6 @@ import {
   Layers, 
   GraduationCap, 
   Scissors,
-  Cross,
   Shield,
   Users,
   Info,
@@ -100,27 +99,6 @@ export const Projects: React.FC = () => {
             <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
               <span>Multi-ateliers Bamako</span>
               <span className="text-purple-400">Flutter cross-platform</span>
-            </div>
-          </div>
-        );
-
-      case 'api-pharmacies':
-        return (
-          <div className="w-full h-44 bg-gradient-to-br from-emerald-950 via-slate-900 to-teal-950 p-4 flex flex-col justify-between rounded-t-xl border-b border-slate-200 dark:border-slate-800 relative overflow-hidden group-hover:scale-[1.01] transition-transform duration-300">
-            <div className="flex items-center justify-between text-[11px] font-mono text-slate-300">
-              <div className="flex items-center gap-1.5 bg-slate-950/80 px-2 py-0.5 rounded border border-slate-800">
-                <Cross className="w-3.5 h-3.5 text-emerald-400" />
-                <span>PharmaCore_REST_API</span>
-              </div>
-              <span className="text-emerald-300 bg-emerald-500/15 px-2 py-0.5 rounded border border-emerald-500/30">Spring Boot + Postgres</span>
-            </div>
-            <div className="bg-slate-950/90 rounded-lg p-2 font-mono text-[10px] text-slate-300 border border-slate-800 my-auto space-y-1">
-              <div className="text-emerald-400">GET /api/v1/pharmacies/de-garde?lat=12.639&lng=-8.002</div>
-              <div className="text-slate-400 pl-2">&#123; "count": 14, "status": "200_OK", "distance_max_km": 5 &#125;</div>
-            </div>
-            <div className="flex items-center justify-between text-[10px] font-mono text-slate-400">
-              <span>Gestion des gardes & stocks</span>
-              <span className="text-emerald-400">Google Maps Geocoding</span>
             </div>
           </div>
         );

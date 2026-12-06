@@ -194,24 +194,6 @@ export const projectsData: Project[] = [
     badge: "Mobile & Métier"
   },
   {
-    id: "api-pharmacies",
-    title: "API & Plateforme Centralisée pour Pharmacies",
-    category: "api",
-    categoryLabel: "API & Architecture",
-    description: "Système centralisé de géolocalisation des pharmacies et de vérification de disponibilité des médicaments en temps réel.",
-    longDescription: "Projet d'envergure conçu pour interconnecter les officines de pharmacie. Il permet aux usagers de localiser instantanément les pharmacies de garde les plus proches et de vérifier la disponibilité des stocks de médicaments recherchés.",
-    technologies: ["Spring Boot", "API REST", "PostgreSQL", "Flutter", "Google Maps API"],
-    features: [
-      "Annuaire et géolocalisation interactive des pharmacies avec Google Maps",
-      "Indexation et recherche multicritère des médicaments",
-      "Gestion et synchronisation des stocks de médicaments",
-      "Système de réservation et précommandes en ligne",
-      "API REST centralisée et sécurisée pour la communication multi-plateforme"
-    ],
-    iconName: "Cross",
-    badge: "Architecture & Santé"
-  },
-  {
     id: "plateforme-vps-vpn",
     title: "Plateforme Commerciale VPS & VPN",
     category: "web",
