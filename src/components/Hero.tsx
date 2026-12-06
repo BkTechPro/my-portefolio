@@ -237,7 +237,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCV }) => {
                 <div className="px-4 py-2.5 bg-slate-950/90 border-t border-slate-800 flex items-center justify-between text-[11px]">
                   <div className="flex items-center gap-2 text-slate-400">
                     <Layers className="w-3.5 h-3.5 text-blue-400" />
-                    <span>5 Projets Réalisés</span>
+                    <span>8 Projets Réalisés</span>
                   </div>
                   <a 
                     href="#projects" 

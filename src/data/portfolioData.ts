@@ -172,7 +172,6 @@ export const projectsData: Project[] = [
       "Génération automatique de reçus et bulletins au format PDF",
       "Module d'administration et de gestion des accès"
     ],
-    githubUrl: "https://github.com/votre-compte/gestion-scolaire", // Placeholder
     iconName: "GraduationCap",
     badge: "Production / Gestion"
   },
@@ -191,7 +190,6 @@ export const projectsData: Project[] = [
       "Gestion centralisée des données de l'atelier via API REST",
       "Interface mobile ergonomique pour une utilisation en atelier"
     ],
-    githubUrl: "https://github.com/votre-compte/gestion-atelier-couture", // Placeholder
     iconName: "Scissors",
     badge: "Mobile & Métier"
   },
@@ -210,7 +208,6 @@ export const projectsData: Project[] = [
       "Système de réservation et précommandes en ligne",
       "API REST centralisée et sécurisée pour la communication multi-plateforme"
     ],
-    githubUrl: "https://github.com/votre-compte/api-pharmacies", // Placeholder
     iconName: "Cross",
     badge: "Architecture & Santé"
   },
@@ -230,7 +227,6 @@ export const projectsData: Project[] = [
       "Gestion des thèmes clair / sombre (Dark/Light mode)",
       "Architecture hybride moderne couplant robustesse Laravel et réactivité React"
     ],
-    githubUrl: "https://github.com/votre-compte/plateforme-vps-vpn", // Placeholder
     iconName: "Shield",
     badge: "Stack Moderne"
   },
@@ -249,8 +245,6 @@ export const projectsData: Project[] = [
       "Hébergement et publication automatique sur GitHub Pages",
       "Démonstration de bonnes pratiques de versioning et de travail d'équipe"
     ],
-    githubUrl: "https://github.com/votre-compte/portfolio-collaboratif", // Placeholder
-    demoUrl: "https://votre-compte.github.io/portfolio-collaboratif", // Placeholder
     iconName: "Users",
     badge: "Projet d'Équipe & CI/CD"
   },
